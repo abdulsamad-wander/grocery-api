@@ -1,0 +1,465 @@
+{
+  "status": "success",
+  "total": 50,
+  "products": [
+    {
+      "id": 1,
+      "name": "Fresh Apples",
+      "description": "Crisp red apples",
+      "category": "Fruits",
+      "price": 2.99,
+      "stock": 120,
+      "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce"
+    },
+    {
+      "id": 2,
+      "name": "Bananas",
+      "description": "Organic ripe bananas",
+      "category": "Fruits",
+      "price": 1.49,
+      "stock": 150,
+      "image": "https://images.unsplash.com/photo-1574226516831-e1dff420e12c"
+    },
+    {
+      "id": 3,
+      "name": "Oranges",
+      "description": "Juicy fresh oranges",
+      "category": "Fruits",
+      "price": 3.29,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e"
+    },
+    {
+      "id": 4,
+      "name": "Grapes",
+      "description": "Seedless green grapes",
+      "category": "Fruits",
+      "price": 4.19,
+      "stock": 90,
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea"
+    },
+    {
+      "id": 5,
+      "name": "Mangoes",
+      "description": "Sweet ripe mangoes",
+      "category": "Fruits",
+      "price": 5.49,
+      "stock": 80,
+      "image": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2"
+    },
+
+    {
+      "id": 6,
+      "name": "Tomatoes",
+      "description": "Fresh red tomatoes",
+      "category": "Vegetables",
+      "price": 1.99,
+      "stock": 110,
+      "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce"
+    },
+    {
+      "id": 7,
+      "name": "Potatoes",
+      "description": "Organic potatoes",
+      "category": "Vegetables",
+      "price": 2.49,
+      "stock": 200,
+      "image": "https://images.unsplash.com/photo-1582515073490-dc0c39c3c4c9"
+    },
+    {
+      "id": 8,
+      "name": "Onions",
+      "description": "Fresh red onions",
+      "category": "Vegetables",
+      "price": 1.79,
+      "stock": 180,
+      "image": "https://images.unsplash.com/photo-1604908554168-1c4aaf84f0bb"
+    },
+    {
+      "id": 9,
+      "name": "Carrots",
+      "description": "Crunchy carrots",
+      "category": "Vegetables",
+      "price": 1.59,
+      "stock": 130,
+      "image": "https://images.unsplash.com/photo-1582515073490-dc0c39c3c4c9"
+    },
+    {
+      "id": 10,
+      "name": "Cucumbers",
+      "description": "Fresh green cucumbers",
+      "category": "Vegetables",
+      "price": 1.29,
+      "stock": 140,
+      "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce"
+    },
+
+    {
+      "id": 11,
+      "name": "Milk 1L",
+      "description": "Full cream milk",
+      "category": "Dairy",
+      "price": 1.25,
+      "stock": 90,
+      "image": "https://images.unsplash.com/photo-1585238342028-4bbc6d57e33a"
+    },
+    {
+      "id": 12,
+      "name": "Cheddar Cheese",
+      "description": "Aged cheddar cheese",
+      "category": "Dairy",
+      "price": 4.99,
+      "stock": 60,
+      "image": "https://images.unsplash.com/photo-1585238342028-4bbc6d57e33a"
+    },
+    {
+      "id": 13,
+      "name": "Butter",
+      "description": "Pure dairy butter",
+      "category": "Dairy",
+      "price": 3.49,
+      "stock": 70,
+      "image": "https://images.unsplash.com/photo-1589987607627-616cacdf3b59"
+    },
+    {
+      "id": 14,
+      "name": "Eggs (12)",
+      "description": "Farm fresh eggs",
+      "category": "Dairy",
+      "price": 2.89,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1587486913049-53fc88980cfc"
+    },
+    {
+      "id": 15,
+      "name": "Yogurt",
+      "description": "Natural plain yogurt",
+      "category": "Dairy",
+      "price": 1.99,
+      "stock": 85,
+      "image": "https://images.unsplash.com/photo-1585238342028-4bbc6d57e33a"
+    },
+
+    {
+      "id": 16,
+      "name": "Brown Bread",
+      "description": "Whole wheat bread",
+      "category": "Bakery",
+      "price": 1.99,
+      "stock": 50,
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73"
+    },
+    {
+      "id": 17,
+      "name": "White Bread",
+      "description": "Soft white bread",
+      "category": "Bakery",
+      "price": 1.75,
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73"
+    },
+    {
+      "id": 18,
+      "name": "Croissants",
+      "description": "Butter croissants",
+      "category": "Bakery",
+      "price": 3.99,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "id": 19,
+      "name": "Donuts",
+      "description": "Chocolate donuts",
+      "category": "Bakery",
+      "price": 2.99,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "id": 20,
+      "name": "Muffins",
+      "description": "Blueberry muffins",
+      "category": "Bakery",
+      "price": 3.49,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+
+    {
+      "id": 21,
+      "name": "Basmati Rice",
+      "description": "Premium basmati rice",
+      "category": "Grains",
+      "price": 9.99,
+      "stock": 70,
+      "image": "https://images.unsplash.com/photo-1604908177522-42963c3c09b5"
+    },
+    {
+      "id": 22,
+      "name": "Wheat Flour",
+      "description": "Fine wheat flour",
+      "category": "Grains",
+      "price": 6.49,
+      "stock": 85,
+      "image": "https://images.unsplash.com/photo-1587738347117-2fbc52f58c88"
+    },
+    {
+      "id": 23,
+      "name": "Oats",
+      "description": "Healthy breakfast oats",
+      "category": "Grains",
+      "price": 4.29,
+      "stock": 90,
+      "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc"
+    },
+    {
+      "id": 24,
+      "name": "Corn Flour",
+      "description": "Fine corn flour",
+      "category": "Grains",
+      "price": 3.99,
+      "stock": 75,
+      "image": "https://images.unsplash.com/photo-1587738347117-2fbc52f58c88"
+    },
+    {
+      "id": 25,
+      "name": "Lentils",
+      "description": "Red lentils",
+      "category": "Grains",
+      "price": 3.49,
+      "stock": 95,
+      "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc"
+    },
+
+    {
+      "id": 26,
+      "name": "Chicken Breast",
+      "description": "Boneless chicken breast",
+      "category": "Meat",
+      "price": 7.99,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1604908177522-42963c3c09b5"
+    },
+    {
+      "id": 27,
+      "name": "Beef Mince",
+      "description": "Fresh beef mince",
+      "category": "Meat",
+      "price": 8.49,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976"
+    },
+    {
+      "id": 28,
+      "name": "Fish Fillet",
+      "description": "Fresh fish fillet",
+      "category": "Meat",
+      "price": 6.99,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947"
+    },
+    {
+      "id": 29,
+      "name": "Chicken Wings",
+      "description": "Fresh chicken wings",
+      "category": "Meat",
+      "price": 5.99,
+      "stock": 50,
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947"
+    },
+    {
+      "id": 30,
+      "name": "Sausages",
+      "description": "Smoked sausages",
+      "category": "Meat",
+      "price": 4.99,
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976"
+    },
+
+    {
+      "id": 31,
+      "name": "Orange Juice",
+      "description": "100% orange juice",
+      "category": "Beverages",
+      "price": 3.29,
+      "stock": 60,
+      "image": "https://images.unsplash.com/photo-1577801599711-2c8a33c63d94"
+    },
+    {
+      "id": 32,
+      "name": "Apple Juice",
+      "description": "Fresh apple juice",
+      "category": "Beverages",
+      "price": 3.19,
+      "stock": 55,
+      "image": "https://images.unsplash.com/photo-1577801599711-2c8a33c63d94"
+    },
+    {
+      "id": 33,
+      "name": "Green Tea",
+      "description": "Organic green tea",
+      "category": "Beverages",
+      "price": 4.99,
+      "stock": 70,
+      "image": "https://images.unsplash.com/photo-1518977956815-dee006f3f9c1"
+    },
+    {
+      "id": 34,
+      "name": "Coffee Beans",
+      "description": "Premium coffee beans",
+      "category": "Beverages",
+      "price": 12.99,
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+    },
+    {
+      "id": 35,
+      "name": "Soft Drink",
+      "description": "Chilled soft drink",
+      "category": "Beverages",
+      "price": 1.49,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    },
+
+    {
+      "id": 36,
+      "name": "Cooking Oil",
+      "description": "Refined cooking oil",
+      "category": "Pantry",
+      "price": 8.99,
+      "stock": 65,
+      "image": "https://images.unsplash.com/photo-1604908177522-42963c3c09b5"
+    },
+    {
+      "id": 37,
+      "name": "Salt",
+      "description": "Iodized salt",
+      "category": "Pantry",
+      "price": 0.99,
+      "stock": 150,
+      "image": "https://images.unsplash.com/photo-1582515073490-dc0c39c3c4c9"
+    },
+    {
+      "id": 38,
+      "name": "Sugar",
+      "description": "Refined sugar",
+      "category": "Pantry",
+      "price": 1.49,
+      "stock": 140,
+      "image": "https://images.unsplash.com/photo-1582515073490-dc0c39c3c4c9"
+    },
+    {
+      "id": 39,
+      "name": "Black Pepper",
+      "description": "Ground black pepper",
+      "category": "Pantry",
+      "price": 2.79,
+      "stock": 60,
+      "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc"
+    },
+    {
+      "id": 40,
+      "name": "Red Chili Powder",
+      "description": "Spicy chili powder",
+      "category": "Pantry",
+      "price": 2.99,
+      "stock": 55,
+      "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc"
+    },
+
+    {
+      "id": 41,
+      "name": "Toothpaste",
+      "description": "Mint toothpaste",
+      "category": "Household",
+      "price": 2.49,
+      "stock": 80,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    },
+    {
+      "id": 42,
+      "name": "Soap",
+      "description": "Bath soap bar",
+      "category": "Household",
+      "price": 1.29,
+      "stock": 120,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    },
+    {
+      "id": 43,
+      "name": "Shampoo",
+      "description": "Herbal shampoo",
+      "category": "Household",
+      "price": 4.99,
+      "stock": 70,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    },
+    {
+      "id": 44,
+      "name": "Dish Soap",
+      "description": "Liquid dish soap",
+      "category": "Household",
+      "price": 2.79,
+      "stock": 65,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    },
+    {
+      "id": 45,
+      "name": "Laundry Detergent",
+      "description": "Power laundry detergent",
+      "category": "Household",
+      "price": 9.49,
+      "stock": 50,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+    },
+
+    {
+      "id": 46,
+      "name": "Chocolate Bar",
+      "description": "Milk chocolate bar",
+      "category": "Snacks",
+      "price": 1.99,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1541781286675-85a1b5e8b90d"
+    },
+    {
+      "id": 47,
+      "name": "Potato Chips",
+      "description": "Crunchy chips",
+      "category": "Snacks",
+      "price": 2.49,
+      "stock": 95,
+      "image": "https://images.unsplash.com/photo-1541781286675-85a1b5e8b90d"
+    },
+    {
+      "id": 48,
+      "name": "Biscuits",
+      "description": "Butter biscuits",
+      "category": "Snacks",
+      "price": 1.79,
+      "stock": 110,
+      "image": "https://images.unsplash.com/photo-1541781286675-85a1b5e8b90d"
+    },
+    {
+      "id": 49,
+      "name": "Popcorn",
+      "description": "Salted popcorn",
+      "category": "Snacks",
+      "price": 1.99,
+      "stock": 85,
+      "image": "https://images.unsplash.com/photo-1541781286675-85a1b5e8b90d"
+    },
+    {
+      "id": 50,
+      "name": "Ice Cream",
+      "description": "Vanilla ice cream",
+      "category": "Frozen",
+      "price": 4.49,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1505253216365-1dce6d1f7c1b"
+    }
+  ]
+}
